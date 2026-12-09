@@ -1257,11 +1257,11 @@
     "content": ""
   },
   "2026-12-09": {
-    "type": "off",
-    "workStart": "",
-    "workEnd": "",
-    "breakHours": 0,
-    "workHours": 0,
+    "type": "working",
+    "workStart": "08:00",
+    "workEnd": "17:00",
+    "breakHours": 1,
+    "workHours": 8,
     "isOvertime": false,
     "startTime": "",
     "endTime": "",
